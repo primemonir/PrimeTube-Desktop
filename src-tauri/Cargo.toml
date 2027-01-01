@@ -119,7 +119,7 @@ mdns-sd = "0.22.0"
 # FLOW-SYNC/2 WebDAV stores: reading PROPFIND answers.
 quick-xml = "0.42"
 # Reading the segment index of fragmented MP4 audio, to serve it as HLS.
-mp4-atom = { version = "0.17", default-features = false }
+mp4-atom = { version = "0.18", default-features = false }
 deunicode = "1.6.2"
 trash = "5"
 encoding_rs = "0.8"
