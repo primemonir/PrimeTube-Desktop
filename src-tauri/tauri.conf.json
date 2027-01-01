@@ -1,0 +1,131 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Prime Tube",
+  "mainBinaryName": "Prime Tube",
+  "version": "1.0.0",
+  "identifier": "app.primetube.desktop",
+  "build": {
+    "removeUnusedCommands": true,
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Prime Tube",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 480,
+        "minHeight": 360,
+        "maximized": true,
+        "decorations": false,
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --autoplay-policy=no-user-gesture-required",
+        "generalAutofillEnabled": false,
+        "backgroundColor": "#0b1512"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' asset: data: blob: https: http://127.0.0.1:*; media-src 'self' asset: blob: http://127.0.0.1:*; connect-src 'self' ipc: http://ipc.localhost blob: http://127.0.0.1:*; font-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none';"
+    }
+  },
+  "plugins": {
+    "deep-link": {
+      "desktop": {
+        "schemes": [
+          "primetube"
+        ]
+      }
+    },
+    "updater": {
+      "endpoints": [
+        "https://github.com/primemonir/PrimeTube-Desktop/releases/latest/download/latest.json"
+      ],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEQ3NjQyOEVCREQxMjY5MjkKUldRcGFSTGQ2eWhrMThHMzB3Y29Tc3JsTFhpOGJqR1lGY0M0Z01DaVlzL01zNXhLTWUzUDdxcFIK",
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "targets": "all",
+    "category": "Entertainment",
+    "shortDescription": "Prime Tube desktop application.",
+    "longDescription": "Prime Tube desktop application by Prime Monir. Based on Flow Desktop (GPL-3.0), credit to A-EDev / Flow-Tube.",
+    "copyright": "Copyright © 2026-2027 Prime Monir. Based on Flow Desktop (GPL-3.0), credit A-EDev / Flow-Tube.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/256x256.png",
+      "icons/512x512.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": [
+      "sidecar/integrity.cjs",
+      "sidecar/nsig.cjs"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "13.0",
+      "signingIdentity": "-"
+    },
+    "windows": {
+      "allowDowngrades": false,
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      }
+    },
+    "linux": {
+      "appimage": {
+        "bundleMediaFramework": true
+      },
+      "deb": {
+        "desktopTemplate": "linux/prime-tube.desktop",
+        "files": {
+          "/usr/lib/firewalld/services/prime-tube.xml": "linux/firewall/prime-tube.xml",
+          "/etc/ufw/applications.d/prime-tube": "linux/firewall/prime-tube.ufw"
+        },
+        "depends": [
+          "gstreamer1.0-plugins-base",
+          "gstreamer1.0-plugins-good",
+          "gstreamer1.0-plugins-bad",
+          "gstreamer1.0-libav",
+          "gstreamer1.0-gl"
+        ],
+        "recommends": [
+          "gstreamer1.0-plugins-ugly",
+          "gstreamer1.0-tools",
+          "nodejs"
+        ]
+      },
+      "rpm": {
+        "desktopTemplate": "linux/prime-tube.desktop",
+        "files": {
+          "/usr/lib/firewalld/services/prime-tube.xml": "linux/firewall/prime-tube.xml",
+          "/etc/ufw/applications.d/prime-tube": "linux/firewall/prime-tube.ufw"
+        },
+        "depends": [
+          "(gstreamer1-plugins-base or gstreamer-plugins-base)",
+          "(gstreamer1-plugins-good or gstreamer-plugins-good)",
+          "(gstreamer1-plugins-bad-free or gstreamer-plugins-bad)"
+        ],
+        "recommends": [
+          "gstreamer1-plugins-bad-freeworld",
+          "(gstreamer1-plugin-libav or gstreamer-plugins-libav)",
+          "gstreamer1-plugin-openh264",
+          "gstreamer1-plugin-dav1d",
+          "nodejs"
+        ]
+      }
+    },
+    "license": "GPL-3.0-only",
+    "licenseFile": "license.txt"
+  }
+}

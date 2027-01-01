@@ -1,0 +1,4 @@
+[prime-tube]
+title=Prime Tube
+description=Sync between Prime Tube and Prime Tube mobile on the local network
+ports=47900:47901/tcp|5353/udp

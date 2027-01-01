@@ -1,0 +1,24 @@
+Prime Tube Desktop
+Copyright (C) 2026-2027 Prime Monir
+https://primemonir.netlify.app
+
+Prime Tube branding, logo, theme, modifications and additions are
+Copyright (C) 2026-2027 Prime Monir.
+
+Based on Flow Desktop, Copyright (C) A-EDev / Flow-Tube.
+Upstream credit retained.
+
+Prime Tube Desktop is free and open-source software distributed under
+the GNU General Public License v3.0 only (GPL-3.0-only). You are free
+to use, modify and redistribute this software under the terms of the
+license. The full license text is available at:
+https://www.gnu.org/licenses/gpl-3.0.html
+and in the LICENSE file of the source repository:
+https://github.com/primemonir/PrimeTube-Desktop
+
+This program is distributed WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+The Prime Tube name and logo are the branding of Prime Monir; the
+GPL-3.0 license covers the software code and does not grant rights to
+use the Prime Tube name or logo for other products.

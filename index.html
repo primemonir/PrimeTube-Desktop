@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Prime Tube desktop application by Prime Monir."
+    />
+    <title>Prime Tube</title>
+    <script src="/boot-theme.js"></script>
+  </head>
+
+  <body>
+    <style>body{background:#0b1512}#pt-splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(circle at 50% 42%,#123528,#0b1512 70%);transition:opacity .5s}#pt-splash img{width:112px;height:112px;border-radius:28px;animation:ptpop 1.1s cubic-bezier(.2,.9,.3,1.2) both,ptglow 1.8s ease-in-out .9s infinite alternate}#pt-splash h1{color:#fff;font:700 30px system-ui;margin:0;animation:ptfade 1s .3s both}#pt-splash p{color:#7fd6ae;font:500 13px system-ui;letter-spacing:3px;margin:0;animation:ptfade 1s .55s both}.pt-bar{width:150px;height:4px;border-radius:99px;background:#1d3a2d;overflow:hidden}.pt-bar i{display:block;height:100%;width:40%;border-radius:99px;background:#00c853;animation:ptslide 1.1s ease-in-out infinite}@keyframes ptpop{from{transform:scale(.55);opacity:0}to{transform:scale(1);opacity:1}}@keyframes ptglow{from{box-shadow:0 0 0 rgba(0,200,83,0)}to{box-shadow:0 0 42px rgba(0,200,83,.55)}}@keyframes ptfade{from{opacity:0;transform:translateY(10px)}to{opacity:1}}@keyframes ptslide{0%{transform:translateX(-110%)}100%{transform:translateX(390%)}}</style><div id="pt-splash"><img src="/logo.png" alt="Prime Tube"/><h1>Prime Tube</h1><p>PRIME MONIR</p><div class="pt-bar"><i></i></div></div><div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
