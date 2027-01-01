@@ -142,7 +142,7 @@ poly1305 = { version = "0.9", optional = true }
 # the app logo + a video thumbnail (hero image) and register a proper AppUserModelID,
 # so the system attributes notifications to "Flow" instead of PowerShell.
 [target.'cfg(windows)'.dependencies]
-tauri-winrt-notification = "0.8"
+tauri-winrt-notification = "0.9"
 windows-registry = "0.100"
 # Core Audio and the process snapshot name Flow's WebView2 audio in the volume mixer.
 windows = { version = "0.62", features = [
